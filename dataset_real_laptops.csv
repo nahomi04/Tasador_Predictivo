@@ -1,0 +1,26 @@
+Marca,Tipo_Chasis,Memoria_RAM_GB,GPU_Dedicada,Precio_USD
+Apple,Ultrabook,8,No,1339.69
+HP,Notebook,8,No,571.50
+Acer,Notebook,4,No,400.00
+Apple,Ultrabook,16,No,2537.45
+Apple,Ultrabook,8,No,1803.60
+Acer,Notebook,4,No,400.00
+Apple,Ultrabook,16,No,2139.97
+Apple,Ultrabook,8,No,1158.70
+Asus,Ultrabook,16,Si,1495.00
+Acer,Ultrabook,8,No,770.00
+HP,Notebook,4,No,393.90
+HP,Notebook,8,No,344.99
+Apple,Ultrabook,16,Si,2439.97
+Dell,Notebook,4,Si,498.90
+Apple,Ultrabook,8,No,1262.40
+Apple,Ultrabook,8,No,1518.55
+Dell,Notebook,8,Si,745.00
+Apple,Ultrabook,16,Si,2858.00
+Lenovo,Notebook,8,Si,499.00
+Dell,Ultrabook,8,Si,979.00
+Asus,Netbook,2,No,191.90
+Lenovo,Gaming,8,Si,999.00
+HP,Notebook,4,No,258.00
+Dell,2 in 1 Convertible,8,No,819.00
+HP,Ultrabook,8,No,659.00
